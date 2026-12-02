@@ -1,4 +1,5 @@
 import { getStore } from "@netlify/blobs";
+import { applyCommunityCorrections } from "../lib/lacreme-community-corrections.mts";
 function store(){ return getStore("lacrema-community", { consistency: "strong" }); }
 export default async (req: Request) => {
   if (req.method === "GET") {
@@ -6,7 +7,7 @@ export default async (req: Request) => {
     const items = [];
     for (const b of blobs.slice(-150).reverse()) {
       const v = await s.get(b.key, { type: "json" });
-      if (v) items.push(v);
+      if (v) items.push(applyCommunityCorrections(v));
     }
     return Response.json({ items });
   }

@@ -1,4 +1,5 @@
 import { getStore } from "@netlify/blobs";
+import { applyCommunityCorrections } from "../lib/lacreme-community-corrections.mts";
 
 // Keep the legacy store name so every existing community pin survives the public rename.
 function store() {
@@ -7,7 +8,7 @@ function store() {
 
 function normalizeItem(value: any) {
   if (!value || typeof value !== "object") return value;
-  return { ...value, source: "La Creme community" };
+  return { ...applyCommunityCorrections(value), source: "La Creme community" };
 }
 
 export default async (req: Request) => {
