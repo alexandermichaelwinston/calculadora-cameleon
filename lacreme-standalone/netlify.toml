@@ -52,3 +52,27 @@
   from = "/lacrema.html"
   to = "/"
   status = 301
+
+[[redirects]]
+  from = "/auner"
+  to = "/businesses/quality-experience-houston/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/auner/"
+  to = "/businesses/quality-experience-houston/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/auner-es"
+  to = "/es/negocios/quality-experience-houston/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/auner-es/"
+  to = "/es/negocios/quality-experience-houston/"
+  status = 301
+  force = true
