@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "updated": "2026-12-11",
+  "items": [
+    {
+      "id": "lindale-park-remodel-20261211",
+      "businessId": "quality-experience-houston",
+      "businessName": "Quality & Experience LLC · Alex Pros Home & Pool",
+      "title": "Whole-house remodeling in Lindale Park",
+      "titleEs": "Remodelación integral en Lindale Park",
+      "city": "Houston",
+      "neighborhood": "Lindale Park",
+      "projectType": "Whole-house remodeling",
+      "stage": "in_progress",
+      "completedMonth": "",
+      "description": "Interior remodeling in progress in Lindale Park, Houston. Original project photos show room preparation, window and doorway trim, and Michael and Auner on site. The map shows the neighborhood, not the home's exact address.",
+      "descriptionEs": "Remodelación interior en proceso en Lindale Park, Houston. Las fotos originales muestran la preparación de habitaciones, molduras de ventanas y puertas, y a Michael y Auner en la obra. El mapa muestra la colonia, no la dirección exacta de la casa.",
+      "photoUrl": "/assets/auner/whole-house-progress.jpg",
+      "photoAlt": "Auner at the Lindale Park interior remodeling project, with unfinished walls and construction materials.",
+      "photoAltEs": "Auner en la obra de remodelación interior de Lindale Park, con paredes y materiales de construcción en proceso."
+    }
+  ]
+}

@@ -76,3 +76,10 @@
   to = "/es/negocios/quality-experience-houston/"
   status = 301
   force = true
+
+# Project check-ins use the existing enabled Forms service on the shared backend.
+[[redirects]]
+  from = "/project-checkin-submit"
+  to = "https://calculadora-network.netlify.app/lacreme-project-checkin-form"
+  status = 200
+  force = true
